@@ -12,7 +12,7 @@
 
 * Download pcapy source code.
 
-* Modify setup.py to set the include and lib directories.
+* Modify setup.py to set the include and lib directories. [1]
 
 ![](https://raw.github.com/core-ablanco/Miscellaneous/master/Pcapy%20Documentation/03.png)
 
@@ -23,3 +23,5 @@
 * Test the library from a python shell.
 
 ![](https://raw.github.com/core-ablanco/Miscellaneous/master/Pcapy%20Documentation/06.png)
+
+[1] If you are compiling it for 64bit systems, you will have to add the `WpdPack\Lib\x64` folder instead of `WpdPack\Lib`.
