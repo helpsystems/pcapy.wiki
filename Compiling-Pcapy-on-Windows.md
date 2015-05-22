@@ -1,6 +1,6 @@
 * Download Winpcap
 
-![](https://raw.github.com/core-ablanco/Miscellaneous/master/Pcapy%20Documentation/Pcapy Documentation/00-download_winpcap.png)
+![](https://raw.github.com/core-ablanco/Miscellaneous/master/Pcapy%20Documentation/Pcapy%20Documentation/00-download_winpcap.png)
 
 * Download WinPcap Developer's Pack
 
@@ -65,5 +65,4 @@
 
 * Test pcapy
 
-`>>> import pcapy
->>> pcapy.findalldevs()`
+`>>> import pcapy>>> pcapy.findalldevs()`
